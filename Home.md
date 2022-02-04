@@ -5,6 +5,7 @@ PolSpectra is a Python3 package for radio astronomy. Its purpose is to facilitat
 The package defines the polarizationspectra class, which serves as a wrapper around an Astropy Table and ensures that all the necessary columns are included.
 
 
+
 ## Installation
 
 This package is available through PyPi and can be installed through pip in the usual way: `pip install Polspectra`.
@@ -16,6 +17,6 @@ Dependencies: astropy, numpy
 ## Package Usage
 After installation, the package can be imported in the usual way: `import polspectra`
 
-The main functions are listed here (add link to function page).
+The main functions are listed [here](https://github.com/CIRADA-Tools/PolSpectra/wiki/Functions).
 
-(TO-DO: Add notes about behaviour of object columns.)
+Some discussion of the concepts underlying the PolSpectra format, and some example code, can be found [here](https://github.com/CIRADA-Tools/PolSpectra/wiki/Usage-and-concepts).
